@@ -22,7 +22,7 @@ Use the `apify` command or Python code to run scrapers.
 ```python
 from apify_client import ApifyClient
 
-client = ApifyClient('apify_api_9g0nSpalnWvYHfyFVTAtd63a9Zacnu2Wo0P7')
+client = ApifyClient('YOUR_API_TOKEN')
 
 # Run web scraper actor
 actor_call = client.actor('apify/web-scraper').call(run_input={'url': 'https://example.com'})
@@ -73,5 +73,5 @@ apify call apify/web-scraper --input '{"url":"https://example.com"}'
 
 Set in `.env`:
 ```
-APIFY_TOKEN=apify_api_9g0nSpalnWvYHfyFVTAtd63a9Zacnu2Wo0P7
+APIFY_TOKEN=YOUR_API_TOKEN
 ```

@@ -3,6 +3,7 @@
 import re
 from pathlib import Path
 from datetime import datetime
+from typing import Optional
 
 
 def ensure_dir(path: Path) -> Path:
@@ -16,7 +17,7 @@ def get_data_path() -> Path:
     return ensure_dir(Path.home() / ".nanobot")
 
 
-def get_workspace_path(workspace: str | None = None) -> Path:
+def get_workspace_path(workspace: Optional[str] = None) -> Path:
     """Resolve and ensure workspace path. Defaults to ~/.nanobot/workspace."""
     path = Path(workspace).expanduser() if workspace else Path.home() / ".nanobot" / "workspace"
     return ensure_dir(path)
