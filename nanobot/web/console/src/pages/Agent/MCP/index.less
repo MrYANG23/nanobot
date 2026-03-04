@@ -1,0 +1,111 @@
+.mcp-page {
+  height: 100%;
+}
+
+.mcp-page .page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 16px;
+}
+
+.mcp-page .page-header h2 {
+  color: #f1f5f9;
+  font-size: 20px;
+  margin: 0 0 4px 0;
+}
+
+.mcp-page .page-header p {
+  color: #64748b;
+  margin: 0;
+}
+
+.mcp-page .header-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.loading-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 200px;
+}
+
+.clients-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.mcp-client-card {
+  transition: all 0.2s ease;
+}
+
+.mcp-client-card.disabled {
+  opacity: 0.6;
+}
+
+.mcp-client-card .ant-card-body {
+  padding: 16px;
+}
+
+.client-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.client-icon {
+  width: 40px;
+  height: 40px;
+  background: linear-gradient(135deg, rgba(99, 102, 241, 0.2), rgba(59, 130, 246, 0.2));
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #6366f1;
+}
+
+.client-info {
+  flex: 1;
+}
+
+.client-info h3 {
+  color: #f1f5f9;
+  font-size: 15px;
+  margin: 0 0 4px 0;
+}
+
+.config-preview {
+  background: #0f172a;
+  padding: 12px;
+  border-radius: 6px;
+  color: #94a3b8;
+  font-size: 12px;
+  overflow-x: auto;
+  margin: 0;
+}
+
+.client-actions {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid #334155;
+  display: flex;
+  justify-content: flex-end;
+}
+
+/* Collapse override */
+.mcp-client-card .ant-collapse {
+  background: transparent;
+}
+
+.mcp-client-card .ant-collapse-header {
+  color: #94a3b8 !important;
+  padding: 8px 0 !important;
+}
+
+.mcp-client-card .ant-collapse-content-box {
+  padding: 0 !important;
+}
